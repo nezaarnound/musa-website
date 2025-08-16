@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Umubiri wose */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0f1a, #1c1c2e);
+      color: #fff;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: rgba(0,0,0,0.3);
+      border-radius: 8px;
+      margin: 10px;
+    }
+
+  
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #aaa;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+
+    nav .btn {
+      background: #5A4FFF;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    nav .btn:hover {
+      background: #4338ca;
+    }
+    .cta:active{
+        
+      box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.8);
+    }
+    .btn:active{
+        
+      box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.8);
+    }
+    nav{
+        
+      box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.11);
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 10%;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    .hero-text .cta {
+      background: #5A4FFF;
+      padding: 12px 24px;
+      border-radius: 8px;
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero-text .cta:hover {
+      background: #4338ca;
+    }
+
+
+    /* Hero Image */
+    .hero-img {
+      position: relative;
+    }
+
+    .hero-img img {
+      width: 320px;
+      border-radius: 16px;
+      transform: rotate(-2deg);
+      z-index: 2;
+      position: relative;
+      
+      
+     
+    }
+
+    .hero-img::before {
+      content: "";
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      width: 100%;
+      height: 100%;
+      border: 3px solid #5A4FFF;
+      border-radius: 16px;
+      transform: rotate(6deg);
+      z-index: 1;
+      box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.8);
+    }
+   
+    
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-img {
+        margin-top: 40px;
+      }
+      a{
+       font-size: 10px;
+      }
+    }
+.lang{
+
+    background-position: center;
+    zoom: 100rem;
+    width: 1000px;
+    height: 200px;
+    margin-bottom: 25rem;
+    
+}
+.lang img{
+    position: relative;
+    border-radius: 10px;
+    margin-bottom:5rem ;
+    z-index: -1;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo" style="  
+    font-size: large;
+      font-weight: 700;
+      color: #fff;
+ 
+">N.A-8  
+        <br>
+       
+    </div> 
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Our Projects</a></li>
+      <li><a href="#">About Us</a></li>
+    </ul>
+    <button class="btn">Contact Us</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2> <span style="color: burlywood;">Hello, </span> <br>
+        <span style="font-style: italic; font-family: monospace; font-weight: 700; font-size: larger;">
+        I'm  "<u style="font-family: monospace ; border-bottom: 1px solid bisque;">Neza arnound</u>"
+        Web developer
+        </span>
+         </h2>
+         <br>
+      <p>
+       I am a full-stak web developer with extensive experience of over 2years.
+       my experience is developing websites,mobile Apps,and Desktop
+       applications.
+         
+      </p>
+      <button class="cta">Our Services →</button>
+    </div>
+    <div class="hero-img">
+      <img src="picture/my photo.jpg" alt="">
+    </div>
+    <div class="lang"><img src="picture/codeplace.jpg" alt="" width="500px" height="500px"   ></div>
+  </section>
+
+<div style="justify-content: space-between;">    
+    <h2 style=" text-align: center;
+   color: whitesmoke;
+   font-weight: 700;
+
+  
+  "> Examples of websites I have built</h2>
+<br><br>
+</div>
+  
+<div class="all"  style="
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+margin-left: 10rem;
+margin-right: 10rem;
+
+
+
+
+">
+
+  <div class="skils" style="
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  border: 2px solid white;
+   box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.311);
+  ">
+    <h2></h2>
+  </div>
+
+  <div class="skils" style="
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  border: 2px solid blue;
+   box-shadow: 0 0 20px 5px rgba(75, 8, 221, 0.251);
+  ">
+    <h2></h2>
+  </div>
+
+  <div class="skils" style="
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  border: 2px solid blue;
+   box-shadow: 0 0 20px 5px  rgba(75, 8, 221, 0.251);
+  ">
+    <h2></h2>
+  </div>
+
+  <div class="skils" style="
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  border: 2px solid white;
+   box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.311);
+  ">
+    <h2></h2>
+  </div>
+
+  
+  </div>
+
+  
+</body>
+</html>
